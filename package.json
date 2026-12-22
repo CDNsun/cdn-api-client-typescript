@@ -1,0 +1,22 @@
+{
+  "name": "cdnsun",
+  "version": "2.0.0",
+  "description": "A TypeScript client for the CDNsun CDN API.",
+  "license": "MIT",
+  "homepage": "https://cdnsun.com/knowledgebase/api/cdn-api-client",
+  "type": "commonjs",
+  "main": "dist/cdn-api-client.js",
+  "types": "dist/cdn-api-client.d.ts",
+  "files": ["dist/cdn-api-client.js", "dist/cdn-api-client.d.ts"],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "6.0.3"
+  }
+}
